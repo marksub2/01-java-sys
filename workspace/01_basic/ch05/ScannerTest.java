@@ -11,7 +11,7 @@ public class ScannerTest {
         System.out.print("나이 입력: ");
         int age = scanner.nextInt();
         System.out.print("키 입력: ");
-        double height = scanner.nextDouble();g
+        double height = scanner.nextDouble();
         System.out.printf("입력 결과 - 이름: %s, 나이: %d, 키: %.1f", name, age, height);
 
     }
