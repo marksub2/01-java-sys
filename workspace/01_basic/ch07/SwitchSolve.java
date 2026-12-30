@@ -7,6 +7,7 @@ public class SwitchSolve {
         // 둘 다 아닐 경우 "권한 없을" 출력
         String role = "ADMIN"; // "ADMIN" 또는 "USER"
 
+        // switch로 구현
         switch(role){
             case "ADMIN":
                 System.out.println("관리자 권한");
@@ -15,6 +16,16 @@ public class SwitchSolve {
                 System.out.println("일반 사용자");
                 break;
             default:
+                System.out.println("권한 없음");
+        }
+
+        // switch Expression으로 구현
+        switch(role){
+            case "ADMIN"->
+                System.out.println("관리자 권한");
+            case "USER"->
+                System.out.println("일반 사용자");
+            default->
                 System.out.println("권한 없음");
         }
 
@@ -37,6 +48,15 @@ public class SwitchSolve {
             default:
                 System.out.println("알 수 없음");
         }
+
+        // Switch Expression
+        switch(day){
+            case "SUN", "SAT"-> System.out.println("주말");
+            case "MON", "TUE", "WED", "THU", "FRI"-> System.out.println("평일");
+            default-> System.out.println("알 수 없음");
+        }
+
+
         // 1이면 "하나"
         // 2이면 "둘"
         // 나머지는 "기타" 출력
@@ -54,7 +74,12 @@ public class SwitchSolve {
                 System.out.println("기타");
         }
 
-
+        // Switch Expression
+        result = switch (number){
+            case 1-> "하나";
+            case 2-> "둘";
+            default-> "기타";
+        };
         System.out.println(result);
     }
 
